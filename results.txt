@@ -1,0 +1,7 @@
+Recommendations for Interstellar
+                   title                    genres  similarity
+                 Gravity  science fiction thriller    0.465927
+             The Martian science fiction adventure    0.405303
+The Grand Budapest Hotel          comedy adventure    0.224636
+                 Arrival     science fiction drama    0.209630
+           The Lion King animation drama adventure    0.190242
