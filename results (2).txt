@@ -1,0 +1,14 @@
+Recommendations for Iron Man
+       title                    genres  similarity
+The Avengers    action science fiction    0.346217
+  The Matrix    science fiction action    0.248149
+   Inception  science fiction thriller    0.202164
+     Arrival     science fiction drama    0.180443
+ The Martian science fiction adventure    0.177046
+Recommendations for Iron Man
+       title                    genres  similarity
+The Avengers    action science fiction    0.346217
+  The Matrix    science fiction action    0.248149
+   Inception  science fiction thriller    0.202164
+     Arrival     science fiction drama    0.180443
+ The Martian science fiction adventure    0.177046
